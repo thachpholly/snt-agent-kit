@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.13.2
+
+### `@sensolus/snt-agent-kit`
+
+- Version bump only (publish parity).
+
+### `@sensolus/create-snt-agent-app` 0.8.9
+
+- Template: `SQLAlchemy` 2.0.59 (was 2.0.54), past a known vulnerability. Apps made from an older template need the same pin.
+
 ## 0.13.1
 
 ### `@sensolus/snt-agent-kit`
